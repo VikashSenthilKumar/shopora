@@ -13,6 +13,8 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/products", require("./routes/products"));
+app.use("/api/auth", require("./routes/auth"));
+app.use("/api/admin", require("./routes/admin"));
 
 const PORT = process.env.PORT || 5000;
 
